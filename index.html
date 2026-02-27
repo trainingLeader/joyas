@@ -3,10 +3,433 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joyas</title>
+    <title>AURUM — Joyería de Lujo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+
+    <!-- HEADER / NAV -->
+    <header class="header">
+        <div class="header__top">
+            <p class="header__announcement">Envío gratuito en pedidos superiores a $500.000</p>
+        </div>
+        <nav class="nav">
+            <div class="nav__logo">
+                <span class="nav__logo-text">AURUM</span>
+                <span class="nav__logo-sub">Joyería</span>
+            </div>
+            <ul class="nav__links">
+                <li><a href="#colecciones">Colecciones</a></li>
+                <li><a href="#destacados">Destacados</a></li>
+                <li><a href="#materiales">Materiales</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav__actions">
+                <button class="nav__icon" aria-label="Buscar">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </button>
+                <button class="nav__icon" aria-label="Carrito">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                </button>
+                <button class="nav__hamburger" aria-label="Menu" id="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="nav__mobile" id="mobileMenu">
+            <ul>
+                <li><a href="#colecciones">Colecciones</a></li>
+                <li><a href="#destacados">Destacados</a></li>
+                <li><a href="#materiales">Materiales</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero__bg">
+            <div class="hero__orb hero__orb--1"></div>
+            <div class="hero__orb hero__orb--2"></div>
+        </div>
+        <div class="hero__content">
+            <p class="hero__eyebrow">Colección 2025</p>
+            <h1 class="hero__title">El arte de lo<br><em>eterno</em></h1>
+            <p class="hero__subtitle">Joyas artesanales que trascienden el tiempo.<br>Cada pieza, una historia única forjada en oro y piedras preciosas.</p>
+            <div class="hero__actions">
+                <a href="#colecciones" class="btn btn--primary">Explorar Colección</a>
+                <a href="#destacados" class="btn btn--ghost">Ver Destacados</a>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <span>Scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stats__grid">
+            <div class="stats__item">
+                <span class="stats__number">24K</span>
+                <span class="stats__label">Oro Puro</span>
+            </div>
+            <div class="stats__divider"></div>
+            <div class="stats__item">
+                <span class="stats__number">+500</span>
+                <span class="stats__label">Diseños Únicos</span>
+            </div>
+            <div class="stats__divider"></div>
+            <div class="stats__item">
+                <span class="stats__number">15</span>
+                <span class="stats__label">Años de Tradición</span>
+            </div>
+            <div class="stats__divider"></div>
+            <div class="stats__item">
+                <span class="stats__number">100%</span>
+                <span class="stats__label">Artesanal</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLECCIONES -->
+    <section class="colecciones" id="colecciones">
+        <div class="section-header">
+            <p class="section-eyebrow">Nuestras Colecciones</p>
+            <h2 class="section-title">Líneas de diseño</h2>
+        </div>
+        <div class="colecciones__grid">
+            <div class="coleccion-card coleccion-card--large">
+                <div class="coleccion-card__img coleccion-card__img--gold"></div>
+                <div class="coleccion-card__content">
+                    <span class="coleccion-card__tag">Nueva</span>
+                    <h3>Celestial</h3>
+                    <p>Inspirada en las constelaciones, piezas que capturan la luz de las estrellas.</p>
+                    <a href="#" class="link-arrow">Ver colección →</a>
+                </div>
+            </div>
+            <div class="coleccion-card">
+                <div class="coleccion-card__img coleccion-card__img--silver"></div>
+                <div class="coleccion-card__content">
+                    <h3>Natura</h3>
+                    <p>Formas orgánicas tomadas de la naturaleza.</p>
+                    <a href="#" class="link-arrow">Ver colección →</a>
+                </div>
+            </div>
+            <div class="coleccion-card">
+                <div class="coleccion-card__img coleccion-card__img--rose"></div>
+                <div class="coleccion-card__content">
+                    <h3>Romance</h3>
+                    <p>Piezas clásicas para momentos inolvidables.</p>
+                    <a href="#" class="link-arrow">Ver colección →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS DESTACADOS -->
+    <section class="productos" id="destacados">
+        <div class="section-header">
+            <p class="section-eyebrow">Selección Especial</p>
+            <h2 class="section-title">Piezas Destacadas</h2>
+        </div>
+        <div class="productos__grid">
+
+            <article class="producto-card">
+                <div class="producto-card__img-wrap">
+                    <div class="producto-card__img producto-card__img--1"></div>
+                    <div class="producto-card__overlay">
+                        <button class="btn-overlay">Ver detalles</button>
+                    </div>
+                    <span class="producto-card__badge">Nuevo</span>
+                </div>
+                <div class="producto-card__info">
+                    <span class="producto-card__categoria">Anillos</span>
+                    <h3 class="producto-card__nombre">Anillo Eternidad Oro 18K</h3>
+                    <div class="producto-card__rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(24)</span>
+                    </div>
+                    <div class="producto-card__precio">
+                        <span class="precio-actual">$1.250.000</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="producto-card">
+                <div class="producto-card__img-wrap">
+                    <div class="producto-card__img producto-card__img--2"></div>
+                    <div class="producto-card__overlay">
+                        <button class="btn-overlay">Ver detalles</button>
+                    </div>
+                    <span class="producto-card__badge producto-card__badge--sale">-15%</span>
+                </div>
+                <div class="producto-card__info">
+                    <span class="producto-card__categoria">Collares</span>
+                    <h3 class="producto-card__nombre">Collar Solsticio Diamantes</h3>
+                    <div class="producto-card__rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(18)</span>
+                    </div>
+                    <div class="producto-card__precio">
+                        <span class="precio-actual">$2.890.000</span>
+                        <span class="precio-anterior">$3.400.000</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="producto-card">
+                <div class="producto-card__img-wrap">
+                    <div class="producto-card__img producto-card__img--3"></div>
+                    <div class="producto-card__overlay">
+                        <button class="btn-overlay">Ver detalles</button>
+                    </div>
+                </div>
+                <div class="producto-card__info">
+                    <span class="producto-card__categoria">Aretes</span>
+                    <h3 class="producto-card__nombre">Aretes Luna Perla & Oro</h3>
+                    <div class="producto-card__rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="reviews">(31)</span>
+                    </div>
+                    <div class="producto-card__precio">
+                        <span class="precio-actual">$780.000</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="producto-card">
+                <div class="producto-card__img-wrap">
+                    <div class="producto-card__img producto-card__img--4"></div>
+                    <div class="producto-card__overlay">
+                        <button class="btn-overlay">Ver detalles</button>
+                    </div>
+                    <span class="producto-card__badge">Exclusivo</span>
+                </div>
+                <div class="producto-card__info">
+                    <span class="producto-card__categoria">Pulseras</span>
+                    <h3 class="producto-card__nombre">Pulsera Constelación Zafiros</h3>
+                    <div class="producto-card__rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(9)</span>
+                    </div>
+                    <div class="producto-card__precio">
+                        <span class="precio-actual">$3.150.000</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="producto-card">
+                <div class="producto-card__img-wrap">
+                    <div class="producto-card__img producto-card__img--5"></div>
+                    <div class="producto-card__overlay">
+                        <button class="btn-overlay">Ver detalles</button>
+                    </div>
+                </div>
+                <div class="producto-card__info">
+                    <span class="producto-card__categoria">Anillos</span>
+                    <h3 class="producto-card__nombre">Anillo Solitario Brillante</h3>
+                    <div class="producto-card__rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(42)</span>
+                    </div>
+                    <div class="producto-card__precio">
+                        <span class="precio-actual">$4.200.000</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="producto-card">
+                <div class="producto-card__img-wrap">
+                    <div class="producto-card__img producto-card__img--6"></div>
+                    <div class="producto-card__overlay">
+                        <button class="btn-overlay">Ver detalles</button>
+                    </div>
+                    <span class="producto-card__badge producto-card__badge--sale">-20%</span>
+                </div>
+                <div class="producto-card__info">
+                    <span class="producto-card__categoria">Collares</span>
+                    <h3 class="producto-card__nombre">Gargantilla Esmeraldas Vintage</h3>
+                    <div class="producto-card__rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="reviews">(15)</span>
+                    </div>
+                    <div class="producto-card__precio">
+                        <span class="precio-actual">$1.920.000</span>
+                        <span class="precio-anterior">$2.400.000</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+        <div class="productos__cta">
+            <a href="#" class="btn btn--outline">Ver todos los productos</a>
+        </div>
+    </section>
+
+    <!-- BANNER PROMO -->
+    <section class="banner-promo">
+        <div class="banner-promo__bg"></div>
+        <div class="banner-promo__content">
+            <p class="banner-promo__eyebrow">Oferta especial</p>
+            <h2 class="banner-promo__title">Grabado personalizado<br>en todas las piezas</h2>
+            <p class="banner-promo__text">Dale un toque único a tu joya con un mensaje especial. Sin costo adicional en pedidos superiores a $1.000.000</p>
+            <a href="#" class="btn btn--primary">Personalizar ahora</a>
+        </div>
+    </section>
+
+    <!-- MATERIALES -->
+    <section class="materiales" id="materiales">
+        <div class="section-header">
+            <p class="section-eyebrow">Calidad Superior</p>
+            <h2 class="section-title">Nuestros Materiales</h2>
+        </div>
+        <div class="materiales__grid">
+            <div class="material-item">
+                <div class="material-item__icon material-item__icon--oro"></div>
+                <h3>Oro 18K & 24K</h3>
+                <p>El oro más puro, trabajado a mano por nuestros maestros joyeros con décadas de experiencia.</p>
+            </div>
+            <div class="material-item">
+                <div class="material-item__icon material-item__icon--platino"></div>
+                <h3>Platino</h3>
+                <p>El metal más noble y resistente, perfecto para piezas que durarán generaciones.</p>
+            </div>
+            <div class="material-item">
+                <div class="material-item__icon material-item__icon--diamante"></div>
+                <h3>Diamantes</h3>
+                <p>Certificados GIA, seleccionados por claridad, corte y brillo excepcional.</p>
+            </div>
+            <div class="material-item">
+                <div class="material-item__icon material-item__icon--piedras"></div>
+                <h3>Piedras Preciosas</h3>
+                <p>Esmeraldas colombianas, zafiros y rubíes de origen ético y trazable.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonios">
+        <div class="section-header">
+            <p class="section-eyebrow">Clientes Felices</p>
+            <h2 class="section-title">Lo que dicen de nosotros</h2>
+        </div>
+        <div class="testimonios__grid">
+            <div class="testimonio-card">
+                <div class="testimonio-card__stars">★★★★★</div>
+                <p class="testimonio-card__texto">"El anillo de compromiso superó todas mis expectativas. La calidad del oro y el brillo del diamante son simplemente perfectos."</p>
+                <div class="testimonio-card__autor">
+                    <div class="testimonio-card__avatar testimonio-card__avatar--1"></div>
+                    <div>
+                        <strong>Carolina M.</strong>
+                        <span>Bogotá, Colombia</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonio-card">
+                <div class="testimonio-card__stars">★★★★★</div>
+                <p class="testimonio-card__texto">"Compré los aretes de perla para mi madre. La presentación del empaque y la calidad de la joya la hicieron llorar de emoción."</p>
+                <div class="testimonio-card__autor">
+                    <div class="testimonio-card__avatar testimonio-card__avatar--2"></div>
+                    <div>
+                        <strong>Andrés P.</strong>
+                        <span>Medellín, Colombia</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonio-card">
+                <div class="testimonio-card__stars">★★★★★</div>
+                <p class="testimonio-card__texto">"El servicio personalizado y el grabado en mi pulsera la convirtieron en una pieza verdaderamente única e irrepetible."</p>
+                <div class="testimonio-card__autor">
+                    <div class="testimonio-card__avatar testimonio-card__avatar--3"></div>
+                    <div>
+                        <strong>Valentina R.</strong>
+                        <span>Cali, Colombia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="newsletter__content">
+            <p class="section-eyebrow">Únete a AURUM</p>
+            <h2>Recibe acceso exclusivo<br>a nuevas colecciones</h2>
+            <p>Sé el primero en conocer nuestros nuevos diseños y ofertas especiales para suscriptores.</p>
+            <form class="newsletter__form" onsubmit="return false;">
+                <input type="email" placeholder="Tu correo electrónico" class="newsletter__input">
+                <button type="submit" class="btn btn--primary">Suscribirme</button>
+            </form>
+            <p class="newsletter__legal">Al suscribirte aceptas nuestra política de privacidad. Sin spam, prometido.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contacto">
+        <div class="footer__top">
+            <div class="footer__brand">
+                <span class="nav__logo-text">AURUM</span>
+                <span class="nav__logo-sub">Joyería</span>
+                <p>Creamos joyas únicas que cuentan historias y trascienden el tiempo.</p>
+                <div class="footer__social">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Pinterest">PT</a>
+                </div>
+            </div>
+            <div class="footer__links">
+                <div class="footer__col">
+                    <h4>Colecciones</h4>
+                    <ul>
+                        <li><a href="#">Celestial</a></li>
+                        <li><a href="#">Natura</a></li>
+                        <li><a href="#">Romance</a></li>
+                        <li><a href="#">Clásica</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="#">Anillos</a></li>
+                        <li><a href="#">Collares</a></li>
+                        <li><a href="#">Aretes</a></li>
+                        <li><a href="#">Pulseras</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="#">Sobre nosotros</a></li>
+                        <li><a href="#">Envíos</a></li>
+                        <li><a href="#">Devoluciones</a></li>
+                        <li><a href="#">Garantía</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>info@aurum.co</li>
+                        <li>+57 310 000 0000</li>
+                        <li>Bogotá, Colombia</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2025 AURUM Joyería. Todos los derechos reservados.</p>
+            <div class="footer__payments">
+                <span>Visa</span>
+                <span>MC</span>
+                <span>PSE</span>
+                <span>Nequi</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
